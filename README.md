@@ -16,7 +16,13 @@ A local project-memory tool that lets Claude Code and Codex pick up the same wor
 
 **Demo result:** Claude Code saved one QA rule for a fictional project. A fresh Codex session retrieved the same record ID and turned the rule into a three-step test checklist.
 
-[View the Shared Brain walkthrough](docs/shared-brain-demo.md)
+[![Shared Brain live activity with a new lesson recorded for Paper Kite](assets/shared-brain-learning.png)](docs/shared-brain-demo.md#learning-activity-and-graph)
+
+[![Shared Brain’s 3D graph with connected Paper Kite topic and learned-lesson nodes](assets/shared-brain-graph.png)](docs/shared-brain-demo.md#learning-activity-and-graph)
+
+A separate run in the Shared Brain UI records a new lesson and links related topics. The synthetic graph grows from **3 to 6 nodes** and **2 to 6 links**.
+
+[See the learning activity and graph](docs/shared-brain-demo.md#learning-activity-and-graph) · [View the assistant handoff](docs/shared-brain-demo.md#assistant-handoff)
 
 ## Robotics
 
